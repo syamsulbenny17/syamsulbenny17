@@ -1,0 +1,1559 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Benny Syamsul Mubarok — IT Support &amp; Infrastructure Specialist</title>
+  <meta name="description" content="Portfolio of Benny Syamsul Mubarok, IT Support & Infrastructure Specialist based in Central Jakarta with 4+ years of experience in Microsoft 365, Google Workspace, MikroTik networking, ITAM, and enterprise web support." />
+  <meta property="og:title" content="Benny Syamsul Mubarok — IT Support & Infrastructure Specialist" />
+  <meta property="og:description" content="Over 4 years managing corporate IT infrastructure, multi-entity Microsoft 365, networking, CCTV/VMS, and technical support for 100+ users." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1120'/%3E%3Crect x='3' y='3' width='58' height='58' rx='12' fill='none' stroke='%2338bdf8' stroke-width='2.5'/%3E%3Ctext x='32' y='40' font-family='monospace' font-size='21' font-weight='700' text-anchor='middle' fill='%2338bdf8'%3EBSM%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #0b1120;
+      --bg-alt: #0f172a;
+      --surface: #131c31;
+      --surface-hover: #18233d;
+      --border: rgba(148, 163, 184, 0.16);
+      --border-strong: rgba(56, 189, 248, 0.42);
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --text-subtle: #64748b;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --accent-hover: #0ea5e9;
+      --emerald: #10b981;
+      --emerald-soft: rgba(16, 185, 129, 0.14);
+      --shadow: 0 20px 50px rgba(2, 6, 23, 0.45);
+      --radius: 16px;
+      --nav-bg: rgba(11, 17, 32, 0.82);
+    }
+
+    [data-theme="light"] {
+      --bg: #f8fafc;
+      --bg-alt: #eef2f7;
+      --surface: #ffffff;
+      --surface-hover: #f1f5f9;
+      --border: rgba(15, 23, 42, 0.1);
+      --border-strong: rgba(2, 132, 199, 0.45);
+      --text: #0f172a;
+      --text-muted: #475569;
+      --text-subtle: #64748b;
+      --accent: #0284c7;
+      --accent-soft: rgba(2, 132, 199, 0.1);
+      --accent-hover: #0369a1;
+      --emerald: #059669;
+      --emerald-soft: rgba(5, 150, 105, 0.12);
+      --shadow: 0 14px 36px rgba(15, 23, 42, 0.08);
+      --nav-bg: rgba(248, 250, 252, 0.88);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      transition: background-color 0.25s ease, color 0.25s ease;
+      overflow-x: hidden;
+    }
+
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      background-image:
+        radial-gradient(circle at 18% 12%, rgba(56, 189, 248, 0.09), transparent 36%),
+        radial-gradient(circle at 85% 24%, rgba(16, 185, 129, 0.06), transparent 32%),
+        linear-gradient(to right, rgba(148, 163, 184, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.045) 1px, transparent 1px);
+      background-size: auto, auto, 48px 48px, 48px 48px;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .container {
+      width: min(1120px, calc(100% - 2.5rem));
+      margin: 0 auto;
+    }
+
+    /* Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--nav-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      border: 1px solid var(--border-strong);
+      color: var(--accent);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.35rem;
+      height: 36px;
+      padding: 0 0.7rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--accent);
+    }
+
+    .theme-icon-sun { display: none; }
+    .theme-icon-moon { display: block; }
+    [data-theme="light"] .theme-icon-sun { display: block; }
+    [data-theme="light"] .theme-icon-moon { display: none; }
+
+    .menu-toggle {
+      display: none;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 4.5rem 0 3.5rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.38rem 0.9rem;
+      border-radius: 999px;
+      background: var(--emerald-soft);
+      border: 1px solid rgba(16, 185, 129, 0.28);
+      color: var(--emerald);
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.22);
+      animation: pulse 2.2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.7; transform: scale(0.92); }
+    }
+
+    .hero h1 {
+      font-size: clamp(2.15rem, 4.4vw, 3.35rem);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      margin-bottom: 0.6rem;
+    }
+
+    .hero-role {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: clamp(0.95rem, 1.5vw, 1.15rem);
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 1.1rem;
+    }
+
+    .hero-desc {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+      max-width: 58ch;
+      margin-bottom: 1.85rem;
+    }
+
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.72rem 1.25rem;
+      border-radius: 12px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.15s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .btn:active { transform: translateY(1px); }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #0b1120;
+    }
+
+    [data-theme="light"] .btn-primary {
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--border-strong);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    /* Terminal Ops Card */
+    .terminal-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .terminal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.75rem 1rem;
+      background: var(--bg-alt);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .dots {
+      display: flex;
+      gap: 0.4rem;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+    .dot-r { background: #ef4444; }
+    .dot-y { background: #f59e0b; }
+    .dot-g { background: #10b981; }
+
+    .terminal-title {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      color: var(--text-subtle);
+    }
+
+    .terminal-body {
+      padding: 1.25rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.82rem;
+    }
+
+    .term-line {
+      color: var(--text-muted);
+      margin-bottom: 0.9rem;
+    }
+
+    .term-prompt {
+      color: var(--emerald);
+      font-weight: 600;
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .metric-box {
+      padding: 0.9rem;
+      border-radius: 12px;
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+    }
+
+    .metric-val {
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.15;
+    }
+
+    .metric-label {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      margin-top: 0.2rem;
+    }
+
+    .term-meta {
+      padding-top: 0.75rem;
+      border-top: 1px dashed var(--border);
+      display: grid;
+      gap: 0.35rem;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+
+    .term-key {
+      color: var(--text-subtle);
+    }
+
+    /* Sections */
+    section {
+      padding: 3.75rem 0;
+    }
+
+    .section-header {
+      margin-bottom: 2rem;
+    }
+
+    .section-tag {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.45rem;
+    }
+
+    .section-title {
+      font-size: clamp(1.5rem, 2.8vw, 2.05rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .section-sub {
+      color: var(--text-muted);
+      margin-top: 0.35rem;
+      max-width: 65ch;
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.15rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.35rem;
+      transition: border-color 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+    }
+
+    .skill-head {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .skill-icon {
+      display: grid;
+      place-items: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .skill-head h3 {
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .chip-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .chip {
+      padding: 0.3rem 0.68rem;
+      border-radius: 8px;
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      color: var(--text-muted);
+    }
+
+    /* Experience Timeline */
+    .timeline {
+      position: relative;
+      padding-left: 1.85rem;
+      display: grid;
+      gap: 1.35rem;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 7px;
+      top: 10px;
+      bottom: 10px;
+      width: 2px;
+      background: var(--border);
+    }
+
+    .timeline-item {
+      position: relative;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: -1.85rem;
+      top: 1.35rem;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: var(--bg);
+      border: 3px solid var(--accent);
+    }
+
+    .exp-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .exp-role {
+      font-size: 1.12rem;
+      font-weight: 700;
+    }
+
+    .exp-company {
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.94rem;
+    }
+
+    .exp-date {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      padding: 0.28rem 0.65rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .exp-list {
+      padding-left: 1.15rem;
+      color: var(--text-muted);
+      font-size: 0.93rem;
+      display: grid;
+      gap: 0.4rem;
+      margin-bottom: 0.9rem;
+    }
+
+    /* Projects */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.35rem;
+    }
+
+    .filter-btn {
+      padding: 0.42rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .filter-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #0b1120;
+    }
+
+    [data-theme="light"] .filter-btn.active {
+      color: #ffffff;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.15rem;
+    }
+
+    .project-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .project-card.hidden {
+      display: none;
+    }
+
+    .project-cat {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--emerald);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+    }
+
+    .project-card h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 0.45rem;
+    }
+
+    .project-card p {
+      color: var(--text-muted);
+      font-size: 0.91rem;
+    }
+
+    .project-org {
+      font-size: 0.78rem;
+      color: var(--text-subtle);
+      margin-top: 0.55rem;
+      font-weight: 500;
+    }
+
+    /* Credentials */
+    .cred-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.15rem;
+    }
+
+    .cred-list {
+      display: grid;
+      gap: 0.85rem;
+    }
+
+    .cred-item {
+      padding: 0.9rem 1rem;
+      border-radius: 12px;
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+    }
+
+    .cred-title {
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .cred-meta {
+      color: var(--text-muted);
+      font-size: 0.84rem;
+      margin-top: 0.2rem;
+    }
+
+    .badge-gpa {
+      display: inline-block;
+      margin-top: 0.45rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--emerald);
+      background: var(--emerald-soft);
+      padding: 0.22rem 0.6rem;
+      border-radius: 999px;
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .contact-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .contact-left {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      min-width: 0;
+    }
+
+    .contact-label {
+      font-size: 0.78rem;
+      color: var(--text-subtle);
+      font-weight: 500;
+    }
+
+    .contact-value {
+      font-size: 0.93rem;
+      font-weight: 600;
+      word-break: break-word;
+    }
+
+    .copy-btn {
+      padding: 0.38rem 0.72rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-alt);
+      color: var(--text-muted);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      font-weight: 600;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: all 0.2s ease;
+    }
+
+    .copy-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--accent);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.75rem 0;
+      margin-top: 2rem;
+      color: var(--text-subtle);
+      font-size: 0.84rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    /* Reveal Animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--emerald);
+      padding: 0.65rem 1.05rem;
+      border-radius: 10px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      z-index: 200;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+      .skills-grid,
+      .projects-grid,
+      .cred-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .menu-toggle {
+        display: inline-flex;
+      }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem 1.5rem 1.25rem;
+        background: var(--surface);
+        border-bottom: 1px solid var(--border);
+        gap: 0.9rem;
+      }
+      .nav-links.open {
+        display: flex;
+      }
+      .hero {
+        padding-top: 2.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">BSM</span>
+        <span>Benny Syamsul</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#skills" data-i18n="nav_skills">Skills</a></li>
+        <li><a href="#experience" data-i18n="nav_experience">Experience</a></li>
+        <li><a href="#projects" data-i18n="nav_projects">Highlights</a></li>
+        <li><a href="#credentials" data-i18n="nav_credentials">Education</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <button class="icon-btn" id="langToggle" type="button" aria-label="Switch language">ID</button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme">
+          <svg class="theme-icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="theme-icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            <span data-i18n="hero_status">Open to IT Support &amp; Infrastructure Roles · Central Jakarta</span>
+          </div>
+          <h1>Benny Syamsul Mubarok</h1>
+          <p class="hero-role">&gt; IT Support &amp; Infrastructure Specialist</p>
+          <p class="hero-desc" data-i18n="hero_desc">
+            Hands-on IT professional with over 4 years of experience keeping multi-entity corporate operations reliable—covering Microsoft 365, Google Workspace, MikroTik networking, CCTV/VMS, IT asset management, and enterprise web support for 100+ users.
+          </p>
+          <div class="cta-group">
+            <a class="btn btn-primary" href="mailto:syamsulbenny@gmail.com">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span data-i18n="btn_email">Email Me</span>
+            </a>
+            <a class="btn btn-secondary" href="https://www.linkedin.com/in/benny-syamsul-mubarok/" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a class="btn btn-secondary" href="#experience">
+              <span data-i18n="btn_exp">View Experience</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="terminal-card" aria-label="Profile status metrics">
+          <div class="terminal-header">
+            <div class="dots">
+              <span class="dot dot-r"></span>
+              <span class="dot dot-y"></span>
+              <span class="dot dot-g"></span>
+            </div>
+            <span class="terminal-title">ops-profile.sh</span>
+          </div>
+          <div class="terminal-body">
+            <p class="term-line"><span class="term-prompt">benny@infra:~$</span> status --summary</p>
+            <div class="metrics-grid">
+              <div class="metric-box">
+                <div class="metric-val">4+</div>
+                <div class="metric-label" data-i18n="metric_years">Years Experience</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-val">100+</div>
+                <div class="metric-label" data-i18n="metric_users">Users Supported</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-val">7</div>
+                <div class="metric-label" data-i18n="metric_groups">Company Groups (M365)</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-val">100%</div>
+                <div class="metric-label" data-i18n="metric_rate">Issue Resolution Rate</div>
+              </div>
+            </div>
+            <div class="term-meta">
+              <div><span class="term-key">base:</span> Central Jakarta, Indonesia</div>
+              <div><span class="term-key">lang:</span> Indonesian (Native), English (Fluent)</div>
+              <div><span class="term-key">focus:</span> Infra, Cloud Ops, Networking, ITAM</div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" data-i18n="skills_tag">Core Competencies</span>
+          <h2 class="section-title" data-i18n="skills_title">Technical Toolkit</h2>
+          <p class="section-sub" data-i18n="skills_sub">Platforms, networking systems, and development technologies applied across corporate environments.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card reveal">
+            <div class="skill-head">
+              <div class="skill-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+              </div>
+              <h3 data-i18n="skill_cat_cloud">Cloud &amp; Collaboration</h3>
+            </div>
+            <div class="chip-wrap">
+              <span class="chip">Microsoft Office 365</span>
+              <span class="chip">Google Workspace</span>
+              <span class="chip">Active Directory</span>
+              <span class="chip">Slack</span>
+              <span class="chip">Odoo</span>
+              <span class="chip">Sunfish HR (eHRM)</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="skill-head">
+              <div class="skill-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+              </div>
+              <h3 data-i18n="skill_cat_net">Networking &amp; Security</h3>
+            </div>
+            <div class="chip-wrap">
+              <span class="chip">MikroTik</span>
+              <span class="chip">Firewall</span>
+              <span class="chip">VLAN</span>
+              <span class="chip">VPN</span>
+              <span class="chip">Access Points</span>
+              <span class="chip">Exabytes</span>
+              <span class="chip">Jagoan Hosting</span>
+              <span class="chip">CCTV &amp; VMS</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="skill-head">
+              <div class="skill-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              </div>
+              <h3 data-i18n="skill_cat_ops">Support &amp; Operations</h3>
+            </div>
+            <div class="chip-wrap">
+              <span class="chip">TeamViewer</span>
+              <span class="chip">RustDesk</span>
+              <span class="chip">AnyDesk</span>
+              <span class="chip">Windows OS</span>
+              <span class="chip">macOS</span>
+              <span class="chip">IT Asset Management</span>
+              <span class="chip">Helpdesk &amp; Ticketing</span>
+              <span class="chip">Vendor Procurement</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="skill-head">
+              <div class="skill-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <h3 data-i18n="skill_cat_dev">Web &amp; Programming</h3>
+            </div>
+            <div class="chip-wrap">
+              <span class="chip">PHP</span>
+              <span class="chip">CodeIgniter</span>
+              <span class="chip">ColdFusion</span>
+              <span class="chip">MySQL</span>
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">C++</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" data-i18n="exp_tag">Career Timeline</span>
+          <h2 class="section-title" data-i18n="exp_title">Work Experience</h2>
+          <p class="section-sub" data-i18n="exp_sub">Track record supporting multi-entity business groups, fintech operations, and public-sector web applications.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="card timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="exp-top">
+              <div>
+                <h3 class="exp-role">IT Support</h3>
+                <p class="exp-company">PT KAIA Anugerah Indonesia</p>
+              </div>
+              <span class="exp-date">Jun 2024 – Apr 2026</span>
+            </div>
+            <ul class="exp-list">
+              <li data-i18n="exp1_b1">Administered Microsoft Office 365 across 7 company groups, ensuring consistent access control, email reliability, and user onboarding.</li>
+              <li data-i18n="exp1_b2">Managed corporate hosting and domains via Exabytes and Jagoan Hosting to keep web accessibility and uptime high for 100+ users.</li>
+              <li data-i18n="exp1_b3">Handled hardware/software installations, MikroTik networking, firewall/VLAN/VPN maintenance, and CCTV &amp; VMS configuration.</li>
+              <li data-i18n="exp1_b4">Supported ColdFusion web and payroll maintenance within a Sunfish HR (eHRM) environment while coordinating IT vendor procurement.</li>
+            </ul>
+            <div class="chip-wrap">
+              <span class="chip">Microsoft 365</span>
+              <span class="chip">MikroTik</span>
+              <span class="chip">Exabytes</span>
+              <span class="chip">Jagoan Hosting</span>
+              <span class="chip">CCTV &amp; VMS</span>
+              <span class="chip">ColdFusion</span>
+              <span class="chip">Sunfish HR</span>
+            </div>
+          </article>
+
+          <article class="card timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="exp-top">
+              <div>
+                <h3 class="exp-role">IT &amp; GA Support</h3>
+                <p class="exp-company">PT Kawan Cicil Teknologi Utama</p>
+              </div>
+              <span class="exp-date">Aug 2021 – Feb 2024</span>
+            </div>
+            <ul class="exp-list">
+              <li data-i18n="exp2_b1">Delivered remote and on-site technical troubleshooting using TeamViewer, RustDesk, and AnyDesk with a 100% issue resolution rate.</li>
+              <li data-i18n="exp2_b2">Administered Google Workspace accounts, Slack collaboration tools, and Odoo workflows supporting day-to-day company operations.</li>
+              <li data-i18n="exp2_b3">Executed end-to-end IT Asset Management (ITAM), employee onboarding/offboarding device readiness, procurement, and financial administration.</li>
+            </ul>
+            <div class="chip-wrap">
+              <span class="chip">Google Workspace</span>
+              <span class="chip">TeamViewer</span>
+              <span class="chip">RustDesk</span>
+              <span class="chip">AnyDesk</span>
+              <span class="chip">Odoo</span>
+              <span class="chip">Slack</span>
+              <span class="chip">ITAM</span>
+            </div>
+          </article>
+
+          <article class="card timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="exp-top">
+              <div>
+                <h3 class="exp-role">Programmer Intern (Full Stack)</h3>
+                <p class="exp-company">Diskominfo Kabupaten Bekasi</p>
+              </div>
+              <span class="exp-date">2019</span>
+            </div>
+            <ul class="exp-list">
+              <li data-i18n="exp3_b1">Maintained and modified internal web applications using PHP, CodeIgniter, MySQL, HTML, CSS, and JavaScript.</li>
+              <li data-i18n="exp3_b2">Collaborated on database updates, UI adjustments, and functional enhancements to improve reliability of internal workflows.</li>
+            </ul>
+            <div class="chip-wrap">
+              <span class="chip">PHP</span>
+              <span class="chip">CodeIgniter</span>
+              <span class="chip">MySQL</span>
+              <span class="chip">HTML / CSS</span>
+              <span class="chip">JavaScript</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects / Operational Highlights -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" data-i18n="proj_tag">Operational Highlights</span>
+          <h2 class="section-title" data-i18n="proj_title">Key Systems &amp; Projects</h2>
+          <p class="section-sub" data-i18n="proj_sub">Real systems administered, secured, and maintained throughout my roles.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter highlights">
+          <button class="filter-btn active" type="button" data-filter="all" data-i18n="filter_all">All</button>
+          <button class="filter-btn" type="button" data-filter="infra" data-i18n="filter_infra">Infrastructure</button>
+          <button class="filter-btn" type="button" data-filter="ops" data-i18n="filter_ops">Support &amp; Ops</button>
+          <button class="filter-btn" type="button" data-filter="web" data-i18n="filter_web">Web &amp; Dev</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card reveal" data-category="infra">
+            <div>
+              <div class="project-cat" data-i18n="cat_infra">Infrastructure</div>
+              <h3 data-i18n="p1_title">Multi-Entity M365 &amp; Hosting Administration</h3>
+              <p data-i18n="p1_desc">Centralized Microsoft Office 365 licensing, user accounts, and corporate domain/hosting operations across Exabytes and Jagoan Hosting for 7 company groups and 100+ users.</p>
+              <div class="project-org">PT KAIA Anugerah Indonesia</div>
+            </div>
+            <div class="chip-wrap">
+              <span class="chip">Office 365</span>
+              <span class="chip">Exabytes</span>
+              <span class="chip">Jagoan Hosting</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="infra">
+            <div>
+              <div class="project-cat" data-i18n="cat_infra_net">Network &amp; Security</div>
+              <h3 data-i18n="p2_title">Corporate Network, Firewall &amp; CCTV/VMS</h3>
+              <p data-i18n="p2_desc">Configured and maintained MikroTik routers, firewall rules, VLAN segmentation, VPN connectivity, Wi-Fi access points, and physical CCTV/VMS monitoring systems.</p>
+              <div class="project-org">PT KAIA Anugerah Indonesia</div>
+            </div>
+            <div class="chip-wrap">
+              <span class="chip">MikroTik</span>
+              <span class="chip">VLAN / VPN</span>
+              <span class="chip">CCTV &amp; VMS</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="ops">
+            <div>
+              <div class="project-cat" data-i18n="cat_ops">Support &amp; Ops</div>
+              <h3 data-i18n="p3_title">ITAM Lifecycle &amp; Remote Helpdesk Operations</h3>
+              <p data-i18n="p3_desc">Built consistent IT asset tracking, vendor procurement, onboarding provisioning, and multi-tool remote troubleshooting sustaining a 100% resolution rate.</p>
+              <div class="project-org">PT Kawan Cicil Teknologi Utama</div>
+            </div>
+            <div class="chip-wrap">
+              <span class="chip">ITAM</span>
+              <span class="chip">TeamViewer</span>
+              <span class="chip">RustDesk</span>
+              <span class="chip">AnyDesk</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="web">
+            <div>
+              <div class="project-cat" data-i18n="cat_web">Enterprise Web</div>
+              <h3 data-i18n="p4_title">Sunfish HR (eHRM) &amp; ColdFusion Maintenance</h3>
+              <p data-i18n="p4_desc">Supported internal ColdFusion web and payroll maintenance integrated with the Sunfish HR (eHRM) environment to ensure uninterrupted HR operations.</p>
+              <div class="project-org">PT KAIA Anugerah Indonesia</div>
+            </div>
+            <div class="chip-wrap">
+              <span class="chip">ColdFusion</span>
+              <span class="chip">Sunfish HR</span>
+              <span class="chip">eHRM</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="web">
+            <div>
+              <div class="project-cat" data-i18n="cat_fullstack">Full-Stack Web</div>
+              <h3 data-i18n="p5_title">Internal Government Web Applications</h3>
+              <p data-i18n="p5_desc">Developed, maintained, and updated internal application modules built on PHP, CodeIgniter, MySQL, HTML, CSS, and JavaScript during internship tenure.</p>
+              <div class="project-org">Diskominfo Kabupaten Bekasi</div>
+            </div>
+            <div class="chip-wrap">
+              <span class="chip">PHP</span>
+              <span class="chip">CodeIgniter</span>
+              <span class="chip">MySQL</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section id="credentials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" data-i18n="cred_tag">Background</span>
+          <h2 class="section-title" data-i18n="cred_title">Education &amp; Certifications</h2>
+        </div>
+
+        <div class="cred-grid">
+          <article class="card reveal">
+            <h3 style="margin-bottom: 1rem;" data-i18n="edu_heading">Education</h3>
+            <div class="cred-list">
+              <div class="cred-item">
+                <div class="cred-title">University of Bina Sarana Informatika (UBSI), Cikarang</div>
+                <div class="cred-meta" data-i18n="edu_degree">Associate Degree (D3) in Information Systems · 2017 – 2020</div>
+                <span class="badge-gpa">GPA 3.59 / 4.00</span>
+              </div>
+              <div class="cred-item">
+                <div class="cred-title" data-i18n="lang_heading">Languages</div>
+                <div class="cred-meta" data-i18n="lang_detail">Indonesian (Native) · English (Fluent / Professional)</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <h3 style="margin-bottom: 1rem;" data-i18n="cert_heading">Certifications</h3>
+            <div class="cred-list">
+              <div class="cred-item">
+                <div class="cred-title">IT Service Desk: Monitoring and Metrics Fundamentals</div>
+                <div class="cred-meta">LinkedIn · June 2023</div>
+              </div>
+              <div class="cred-item">
+                <div class="cred-title">Introduction to IT Architecture</div>
+                <div class="cred-meta">LinkedIn · June 2023</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" data-i18n="contact_tag">Get in Touch</span>
+          <h2 class="section-title" data-i18n="contact_title">Let's Connect</h2>
+          <p class="section-sub" data-i18n="contact_sub">Available for IT Support, IT Infrastructure, and Technical Support opportunities (on-site or hybrid in Jakarta and surrounding areas).</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-card reveal">
+            <a href="mailto:syamsulbenny@gmail.com" class="contact-left" style="text-decoration:none;color:inherit;">
+              <div class="skill-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <div>
+                <div class="contact-label">Email</div>
+                <div class="contact-value">syamsulbenny@gmail.com</div>
+              </div>
+            </a>
+            <button class="copy-btn" type="button" id="copyEmailBtn" data-i18n="btn_copy">Copy</button>
+          </div>
+
+          <a class="card contact-card reveal" href="https://wa.me/6282200066617" target="_blank" rel="noopener noreferrer">
+            <div class="contact-left">
+              <div class="skill-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <div class="contact-label">Phone / WhatsApp</div>
+                <div class="contact-value">+62 822-0006-66617</div>
+              </div>
+            </div>
+          </a>
+
+          <a class="card contact-card reveal" href="https://www.linkedin.com/in/benny-syamsul-mubarok/" target="_blank" rel="noopener noreferrer">
+            <div class="contact-left">
+              <div class="skill-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              </div>
+              <div>
+                <div class="contact-label">LinkedIn</div>
+                <div class="contact-value">linkedin.com/in/benny-syamsul-mubarok</div>
+              </div>
+            </div>
+          </a>
+
+          <div class="card contact-card reveal">
+            <div class="contact-left">
+              <div class="skill-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <div class="contact-label" data-i18n="lbl_location">Location</div>
+                <div class="contact-value">Central Jakarta, Indonesia</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Benny Syamsul Mubarok</span>
+      <span data-i18n="footer_note">Hosted with GitHub Pages · Built with HTML, CSS &amp; Vanilla JS</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Email copied!</div>
+
+  <script>
+    const translations = {
+      en: {
+        nav_skills: 'Skills',
+        nav_experience: 'Experience',
+        nav_projects: 'Highlights',
+        nav_credentials: 'Education',
+        nav_contact: 'Contact',
+        hero_status: 'Open to IT Support & Infrastructure Roles · Central Jakarta',
+        hero_desc: 'Hands-on IT professional with over 4 years of experience keeping multi-entity corporate operations reliable—covering Microsoft 365, Google Workspace, MikroTik networking, CCTV/VMS, IT asset management, and enterprise web support for 100+ users.',
+        btn_email: 'Email Me',
+        btn_exp: 'View Experience',
+        metric_years: 'Years Experience',
+        metric_users: 'Users Supported',
+        metric_groups: 'Company Groups (M365)',
+        metric_rate: 'Issue Resolution Rate',
+        skills_tag: 'Core Competencies',
+        skills_title: 'Technical Toolkit',
+        skills_sub: 'Platforms, networking systems, and development technologies applied across corporate environments.',
+        skill_cat_cloud: 'Cloud & Collaboration',
+        skill_cat_net: 'Networking & Security',
+        skill_cat_ops: 'Support & Operations',
+        skill_cat_dev: 'Web & Programming',
+        exp_tag: 'Career Timeline',
+        exp_title: 'Work Experience',
+        exp_sub: 'Track record supporting multi-entity business groups, fintech operations, and public-sector web applications.',
+        exp1_b1: 'Administered Microsoft Office 365 across 7 company groups, ensuring consistent access control, email reliability, and user onboarding.',
+        exp1_b2: 'Managed corporate hosting and domains via Exabytes and Jagoan Hosting to keep web accessibility and uptime high for 100+ users.',
+        exp1_b3: 'Handled hardware/software installations, MikroTik networking, firewall/VLAN/VPN maintenance, and CCTV & VMS configuration.',
+        exp1_b4: 'Supported ColdFusion web and payroll maintenance within a Sunfish HR (eHRM) environment while coordinating IT vendor procurement.',
+        exp2_b1: 'Delivered remote and on-site technical troubleshooting using TeamViewer, RustDesk, and AnyDesk with a 100% issue resolution rate.',
+        exp2_b2: 'Administered Google Workspace accounts, Slack collaboration tools, and Odoo workflows supporting day-to-day company operations.',
+        exp2_b3: 'Executed end-to-end IT Asset Management (ITAM), employee onboarding/offboarding device readiness, procurement, and financial administration.',
+        exp3_b1: 'Maintained and modified internal web applications using PHP, CodeIgniter, MySQL, HTML, CSS, and JavaScript.',
+        exp3_b2: 'Collaborated on database updates, UI adjustments, and functional enhancements to improve reliability of internal workflows.',
+        proj_tag: 'Operational Highlights',
+        proj_title: 'Key Systems & Projects',
+        proj_sub: 'Real systems administered, secured, and maintained throughout my roles.',
+        filter_all: 'All',
+        filter_infra: 'Infrastructure',
+        filter_ops: 'Support & Ops',
+        filter_web: 'Web & Dev',
+        cat_infra: 'Infrastructure',
+        cat_infra_net: 'Network & Security',
+        cat_ops: 'Support & Ops',
+        cat_web: 'Enterprise Web',
+        cat_fullstack: 'Full-Stack Web',
+        p1_title: 'Multi-Entity M365 & Hosting Administration',
+        p1_desc: 'Centralized Microsoft Office 365 licensing, user accounts, and corporate domain/hosting operations across Exabytes and Jagoan Hosting for 7 company groups and 100+ users.',
+        p2_title: 'Corporate Network, Firewall & CCTV/VMS',
+        p2_desc: 'Configured and maintained MikroTik routers, firewall rules, VLAN segmentation, VPN connectivity, Wi-Fi access points, and physical CCTV/VMS monitoring systems.',
+        p3_title: 'ITAM Lifecycle & Remote Helpdesk Operations',
+        p3_desc: 'Built consistent IT asset tracking, vendor procurement, onboarding provisioning, and multi-tool remote troubleshooting sustaining a 100% resolution rate.',
+        p4_title: 'Sunfish HR (eHRM) & ColdFusion Maintenance',
+        p4_desc: 'Supported internal ColdFusion web and payroll maintenance integrated with the Sunfish HR (eHRM) environment to ensure uninterrupted HR operations.',
+        p5_title: 'Internal Government Web Applications',
+        p5_desc: 'Developed, maintained, and updated internal application modules built on PHP, CodeIgniter, MySQL, HTML, CSS, and JavaScript during internship tenure.',
+        cred_tag: 'Background',
+        cred_title: 'Education & Certifications',
+        edu_heading: 'Education',
+        edu_degree: 'Associate Degree (D3) in Information Systems · 2017 – 2020',
+        lang_heading: 'Languages',
+        lang_detail: 'Indonesian (Native) · English (Fluent / Professional)',
+        cert_heading: 'Certifications',
+        contact_tag: 'Get in Touch',
+        contact_title: "Let's Connect",
+        contact_sub: 'Available for IT Support, IT Infrastructure, and Technical Support opportunities (on-site or hybrid in Jakarta and surrounding areas).',
+        btn_copy: 'Copy',
+        lbl_location: 'Location',
+        footer_note: 'Hosted with GitHub Pages · Built with HTML, CSS & Vanilla JS',
+        toast_copied: 'Email copied to clipboard!'
+      },
+      id: {
+        nav_skills: 'Keahlian',
+        nav_experience: 'Pengalaman',
+        nav_projects: 'Proyek',
+        nav_credentials: 'Pendidikan',
+        nav_contact: 'Kontak',
+        hero_status: 'Terbuka untuk Peran IT Support & Infrastruktur · Jakarta Pusat',
+        hero_desc: 'Profesional IT berpengalaman lebih dari 4 tahun dalam menjaga keandalan operasional perusahaan multi-entitas—mencakup Microsoft 365, Google Workspace, jaringan MikroTik, CCTV/VMS, manajemen aset IT (ITAM), dan dukungan web enterprise untuk 100+ pengguna.',
+        btn_email: 'Kirim Email',
+        btn_exp: 'Lihat Pengalaman',
+        metric_years: 'Tahun Pengalaman',
+        metric_users: 'Pengguna Didukung',
+        metric_groups: 'Grup Perusahaan (M365)',
+        metric_rate: 'Tingkat Penyelesaian',
+        skills_tag: 'Kompetensi Utama',
+        skills_title: 'Keahlian Teknis',
+        skills_sub: 'Platform, sistem jaringan, dan teknologi pengembangan yang digunakan di lingkungan kerja korporat.',
+        skill_cat_cloud: 'Cloud & Kolaborasi',
+        skill_cat_net: 'Jaringan & Keamanan',
+        skill_cat_ops: 'Support & Operasional',
+        skill_cat_dev: 'Web & Pemrograman',
+        exp_tag: 'Perjalanan Karier',
+        exp_title: 'Pengalaman Kerja',
+        exp_sub: 'Rekam jejak mengelola infrastruktur grup perusahaan, operasional fintech, dan aplikasi web instansi.',
+        exp1_b1: 'Mengelola Microsoft Office 365 untuk 7 grup perusahaan termasuk kontrol akses, keandalan email, dan onboarding pengguna.',
+        exp1_b2: 'Mengelola hosting dan domain perusahaan melalui Exabytes serta Jagoan Hosting demi menjaga aksesibilitas web dan uptime bagi 100+ pengguna.',
+        exp1_b3: 'Menangani instalasi hardware/software, jaringan MikroTik, pemeliharaan firewall/VLAN/VPN, serta konfigurasi CCTV & VMS.',
+        exp1_b4: 'Mendukung pemeliharaan aplikasi web dan payroll berbasis ColdFusion di lingkungan Sunfish HR (eHRM) serta koordinasi pengadaan vendor IT.',
+        exp2_b1: 'Memberikan troubleshooting remote maupun on-site menggunakan TeamViewer, RustDesk, dan AnyDesk dengan tingkat penyelesaian 100%.',
+        exp2_b2: 'Mengelola akun Google Workspace, Slack, serta dukungan operasional berbasis Odoo untuk kebutuhan harian perusahaan.',
+        exp2_b3: 'Menjalankan IT Asset Management (ITAM), persiapan perangkat onboarding/offboarding karyawan, pengadaan, dan administrasi keuangan IT/GA.',
+        exp3_b1: 'Memelihara dan memodifikasi aplikasi web internal menggunakan PHP, CodeIgniter, MySQL, HTML, CSS, dan JavaScript.',
+        exp3_b2: 'Berkolaborasi dalam pembaruan database, penyesuaian antarmuka, dan peningkatan fungsi sistem internal.',
+        proj_tag: 'Sorotan Operasional',
+        proj_title: 'Sistem & Proyek Utama',
+        proj_sub: 'Sistem nyata yang dikelola, diamankan, dan dipelihara selama masa kerja.',
+        filter_all: 'Semua',
+        filter_infra: 'Infrastruktur',
+        filter_ops: 'Support & Ops',
+        filter_web: 'Web & Dev',
+        cat_infra: 'Infrastruktur',
+        cat_infra_net: 'Jaringan & Keamanan',
+        cat_ops: 'Support & Ops',
+        cat_web: 'Web Enterprise',
+        cat_fullstack: 'Full-Stack Web',
+        p1_title: 'Administrasi M365 & Hosting Multi-Entitas',
+        p1_desc: 'Sentralisasi lisensi Microsoft Office 365, manajemen akun, serta operasional domain dan hosting pada Exabytes & Jagoan Hosting untuk 7 grup perusahaan dan 100+ pengguna.',
+        p2_title: 'Jaringan Korporat, Firewall & CCTV/VMS',
+        p2_desc: 'Konfigurasi dan pemeliharaan router MikroTik, aturan firewall, segmentasi VLAN, koneksi VPN, access point Wi-Fi, serta sistem keamanan CCTV/VMS.',
+        p3_title: 'Siklus ITAM & Operasional Remote Helpdesk',
+        p3_desc: 'Membangun pencatatan aset IT terstruktur, pengadaan vendor, kesiapan perangkat onboarding, dan remote troubleshooting dengan tingkat penyelesaian 100%.',
+        p4_title: 'Pemeliharaan Sunfish HR (eHRM) & ColdFusion',
+        p4_desc: 'Mendukung pemeliharaan aplikasi web dan payroll berbasis ColdFusion yang terintegrasi dengan ekosistem Sunfish HR (eHRM).',
+        p5_title: 'Aplikasi Web Internal Pemerintahan',
+        p5_desc: 'Mengembangkan, memelihara, dan memperbarui modul aplikasi internal berbasis PHP, CodeIgniter, MySQL, HTML, CSS, dan JavaScript.',
+        cred_tag: 'Latar Belakang',
+        cred_title: 'Pendidikan & Sertifikasi',
+        edu_heading: 'Pendidikan',
+        edu_degree: 'Diploma III (D3) Sistem Informasi · 2017 – 2020',
+        lang_heading: 'Bahasa',
+        lang_detail: 'Bahasa Indonesia (Asli) · Bahasa Inggris (Fasih / Profesional)',
+        cert_heading: 'Sertifikasi',
+        contact_tag: 'Hubungi Saya',
+        contact_title: 'Mari Terhubung',
+        contact_sub: 'Terbuka untuk peluang IT Support, IT Infrastructure, dan Technical Support (on-site maupun hybrid di Jakarta dan sekitarnya).',
+        btn_copy: 'Salin',
+        lbl_location: 'Lokasi',
+        footer_note: 'Dihosting dengan GitHub Pages · Dibangun dengan HTML, CSS & Vanilla JS',
+        toast_copied: 'Alamat email berhasil disalin!'
+      }
+    };
+
+    const htmlEl = document.documentElement;
+    const themeToggle = document.getElementById('themeToggle');
+    const langToggle = document.getElementById('langToggle');
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    const copyEmailBtn = document.getElementById('copyEmailBtn');
+    const toast = document.getElementById('toast');
+
+    let currentLang = localStorage.getItem('bsm-lang') || 'en';
+    let currentTheme = localStorage.getItem('bsm-theme') || 'dark';
+
+    function applyTheme(theme) {
+      htmlEl.setAttribute('data-theme', theme);
+      localStorage.setItem('bsm-theme', theme);
+    }
+
+    function applyLang(lang) {
+      currentLang = lang;
+      htmlEl.setAttribute('lang', lang);
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[lang][key]) {
+          el.textContent = translations[lang][key];
+        }
+      });
+      langToggle.textContent = lang === 'en' ? 'ID' : 'EN';
+      localStorage.setItem('bsm-lang', lang);
+    }
+
+    themeToggle.addEventListener('click', () => {
+      currentTheme = currentTheme === 'dark' ? 'light' : 'dark';
+      applyTheme(currentTheme);
+    });
+
+    langToggle.addEventListener('click', () => {
+      applyLang(currentLang === 'en' ? 'id' : 'en');
+    });
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+
+    navLinks.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+
+    // Project Filters
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+        filterButtons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        projectCards.forEach((card) => {
+          const match = filter === 'all' || card.getAttribute('data-category') === filter;
+          card.classList.toggle('hidden', !match);
+        });
+      });
+    });
+
+    // Copy email with toast
+    let toastTimer;
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+    }
+
+    copyEmailBtn.addEventListener('click', async () => {
+      const email = 'syamsulbenny@gmail.com';
+      try {
+        await navigator.clipboard.writeText(email);
+      } catch {
+        const input = document.createElement('input');
+        input.value = email;
+        document.body.appendChild(input);
+        input.select();
+        document.execCommand('copy');
+        input.remove();
+      }
+      showToast(translations[currentLang].toast_copied);
+    });
+
+    // Scroll reveal
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+    // Init
+    document.getElementById('year').textContent = new Date().getFullYear();
+    applyTheme(currentTheme);
+    applyLang(currentLang);
+  </script>
+</body>
+</html>
